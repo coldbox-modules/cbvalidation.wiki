@@ -1,4 +1,4 @@
-[&larr; Configuration](https://github.com/ColdBox/cbox-validation/wiki/Configuration)
+[&larr; Declaring Constraints](https://github.com/ColdBox/cbox-validation/wiki/Declaring-Constraints)
 
 Within any domain object you can define a public variable called constraints that is a assigned an implicit structure of validation rules for any fields or properties in your object:
 

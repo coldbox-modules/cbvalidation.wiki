@@ -1,4 +1,4 @@
-[&larr; Parent](https://github.com/ColdBox/cbox-validation/wiki/Custom-Message-Replacements)
+[&larr; Custom Message Replacements](https://github.com/ColdBox/cbox-validation/wiki/Custom-Message-Replacements)
 
 * DiscreteValidator = operation, operationValue
 * InListValidator = inList

@@ -1,4 +1,4 @@
-[&larr; Parent](https://github.com/ColdBox/cbox-validation/wiki/Valid-Constraints)
+[&larr; Valid Constraints](https://github.com/ColdBox/cbox-validation/wiki/Valid-Constraints)
 
 By default if a constraint fails an error message will be set in the result objects for you in English. If you would like to have your own custom messages for specific constraints you can do so by following the constraint message convention:
 

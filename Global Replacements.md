@@ -1,4 +1,4 @@
-[&larr; Parent](https://github.com/ColdBox/cbox-validation/wiki/Custom-Message-Replacements)
+[&larr; Custom Message Replacements](https://github.com/ColdBox/cbox-validation/wiki/Custom-Message-Replacements)
 
 * rejectedValue - The rejected value
 * field or property - The property or field that was validated
