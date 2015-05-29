@@ -1,4 +1,3 @@
-# Declaring Constraints
 You can define constraints in several locations:
 
 1. Configuration file
