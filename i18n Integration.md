@@ -19,5 +19,5 @@ GenericForm.{Field}.{ConstraintType}=Message
 
 We also setup lots of global {Key} replacements for your messages and also several that the core constraint validators offer as well:
 
-* [Global {} replacements](https://github.com/ColdBox/cbox-validation/wiki/Global-Replacements)
-* [Validator {}  replacements](https://github.com/ColdBox/cbox-validation/wiki/Validator-Replacements)
+* [Global {} replacements](https://github.com/ColdBox/cbox-validation/wiki/i18n-Global-Replacements)
+* [Validator {}  replacements](https://github.com/ColdBox/cbox-validation/wiki/i18n-Validator-Replacements)
