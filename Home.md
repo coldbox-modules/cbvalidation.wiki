@@ -3,7 +3,7 @@ Welcome to the cbox-validation wiki!
 * [Introduction](https://github.com/ColdBox/cbox-validation/wiki/Introduction)
 * [Configuration](https://github.com/ColdBox/cbox-validation/wiki/Configuration)
 * [Declaring Constraints](https://github.com/ColdBox/cbox-validation/wiki/DeclaringConstraints)
-	* [Configuration File](https://github.com/ColdBox/cbox-validation/wiki/configurationFile)
+	* [Configuration File](https://github.com/ColdBox/cbox-validation/wiki/Configuration%20File)
 	* [Domain Object](https://github.com/ColdBox/cbox-validation/wiki/domainObject)
 * [Valid Constraints](https://github.com/ColdBox/cbox-validation/wiki/ValidConstraints)
 	* [Unique Constraints](https://github.com/ColdBox/cbox-validation/wiki/uniqueConstraints)
