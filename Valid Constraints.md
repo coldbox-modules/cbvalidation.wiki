@@ -1,7 +1,7 @@
-## Sub chapters
-	* [Unique Constraints](https://github.com/ColdBox/cbox-validation/wiki/Unique-Constraints)
-	* [Constraint Custom Messages](https://github.com/ColdBox/cbox-validation/wiki/Constraint-Custom-Messages)
-	* [Custom Message Replacements](https://github.com/ColdBox/cbox-validation/wiki/Custom-Message-Replacements)
+#### Child Chapters
+* [Unique Constraints](https://github.com/ColdBox/cbox-validation/wiki/Unique-Constraints)
+* [Constraint Custom Messages](https://github.com/ColdBox/cbox-validation/wiki/Constraint-Custom-Messages)
+* [Custom Message Replacements](https://github.com/ColdBox/cbox-validation/wiki/Custom-Message-Replacements)
 
 Below are all the currently supported constraints:
 
