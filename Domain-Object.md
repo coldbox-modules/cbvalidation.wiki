@@ -40,4 +40,4 @@ component persistent="true"{
 
 That easy! You can just declare these validation rules and ColdBox will validate your properties according to the rules. In this case you can see that a password must be between 6 and 10 characters long, and it cannot be blank.
 
->**Info** By default all properties are of type string and not required
+> **Info** By default all properties are of type string and not required
