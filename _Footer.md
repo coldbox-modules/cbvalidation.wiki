@@ -1,1 +1,1 @@
-Created and Maintained by Ortus Solutions Corporation
+<p align="center">Created and Maintained by Ortus Solutions Corporation</p>

@@ -1,0 +1,14 @@
+[&larr; Validating Constraints](https://github.com/ColdBox/cbox-validation/wiki/Validating-Constraints)
+
+We also have the ability to validate a target object or form with shared constraints from our configuration file:
+
+```javascript
+// validate user object
+	prc.results = validateModel(target=user,constraints="sharedUser");
+
+	// validate incoming form elements in the RC or request collection
+	prc.results = validateModel(target=rc,constraints="sharedUser");
+```
+
+This will validate the object and rc using the sharedUser constraints.
+

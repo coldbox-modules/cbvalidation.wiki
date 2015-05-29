@@ -1,8 +1,3 @@
-#### Child Chapters
-* [Unique Constraints](https://github.com/ColdBox/cbox-validation/wiki/Unique-Constraints)
-* [Constraint Custom Messages](https://github.com/ColdBox/cbox-validation/wiki/Constraint-Custom-Messages)
-* [Custom Message Replacements](https://github.com/ColdBox/cbox-validation/wiki/Custom-Message-Replacements)
-
 Below are all the currently supported constraints:
 
 ```javascript
@@ -73,3 +68,8 @@ Here is a little reference table for you:
 | max | numeric | --- | The value must be less than or equal to this maximum value |
 | unique | boolean | --- | The value must be unique in the ORM object table. Please make sure the name of the property is enclosed in double quotes as the property case has to be the same. e.g. "username" |
 | validator | instantiation path or wirebox DSL  | --- | You can also build your own validators instead of our internal ones. This value will be the instantiation path to the validator or a wirebox id string. Example: validator="mymodel.validators.MyValidator", validator="id:MyValidator" |
+
+#### Child Chapters
+* [Unique Constraints](https://github.com/ColdBox/cbox-validation/wiki/Unique-Constraints)
+* [Constraint Custom Messages](https://github.com/ColdBox/cbox-validation/wiki/Constraint-Custom-Messages)
+* [Custom Message Replacements](https://github.com/ColdBox/cbox-validation/wiki/Custom-Message-Replacements)

@@ -4,6 +4,6 @@ You can define constraints in several locations:
 2. Inside domain object
 3. A-la-carte via event handlers
 
-#### Child Chapters
+#### Chapters
 * [Configuration File](https://github.com/ColdBox/cbox-validation/wiki/Configuration-File)
 * [Domain Object](https://github.com/ColdBox/cbox-validation/wiki/Domain-Object)
