@@ -30,3 +30,16 @@ If you want more control you can use the `hasErrors()` and iterate over the erro
 You can even use the results object in your views to get specific field errors, messagesbox, etc. 
 
 ## Common Methods
+
+The following are some common methods from the validation result object for dealing with errors:
+
+* `getResultMetadata()`
+* `getFieldErrors( [field] )`
+* `getAllErrors( [field] )`
+* `getAllErrorsAsJSON( [field] )`
+* `getAllErrorsAsStruct( [field] )`
+* `getErrorCount( [field] )`
+* `hasErrors( [field] )`
+* `getErrors()`
+
+The API Docs in the module (once installed) will give you the latest information about these methods and arguments.
