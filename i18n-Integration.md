@@ -1,4 +1,8 @@
-If you are using i18n (Internationalization and Localization) in your ColdBox applications you can also localize your validation error messages from the ColdBox validators. You will do this by our lovely conventions for you resource bundle keys:
+If you are using i18n (Internationalization and Localization) in your ColdBox applications you can also localize your validation error messages from the ColdBox validators.
+
+> **Info** You do not need to install the `cbi18n` module.  This module is already a dependency of the `cbvalidation` module.
+
+You will do this by our lovely conventions for you resource bundle keys:
 
 Objects:
 
