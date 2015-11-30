@@ -11,7 +11,6 @@
 	* [Validating with a-la-carte constraints](https://github.com/ColdBox/cbox-validation/wiki/Validating-With-a-la-carte-Constraints)
 	* [Validating Custom Fields](https://github.com/ColdBox/cbox-validation/wiki/Validating-Custom-Fields)
 * [Displaying Errors](https://github.com/ColdBox/cbox-validation/wiki/Displaying-Errors)
-	* [Common Methods](https://github.com/ColdBox/cbox-validation/wiki/common-Methods)
 * [i18n Integration](https://github.com/ColdBox/cbox-validation/wiki/i18n-Integration)
 	* [Global {} replacements](https://github.com/ColdBox/cbox-validation/wiki/i18n-Global-Replacements)
 	* [Validator {} replacements](https://github.com/ColdBox/cbox-validation/wiki/i18n-Validator-Replacements)
