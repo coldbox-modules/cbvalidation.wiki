@@ -21,7 +21,41 @@ Forms with No Shared Constraints
 GenericForm.{Field}.{ConstraintType}=Message
 ```
 
+## Key Replacements
 We also setup lots of global `{Key}` replacements for your messages and also several that the core constraint validators offer as well:
 
-* [Global {} replacements](https://github.com/ColdBox/cbox-validation/wiki/i18n-Global-Replacements)
-* [Validator {}  replacements](https://github.com/ColdBox/cbox-validation/wiki/i18n-Validator-Replacements)
+### Global Replacements
+
+* `{rejectedValue}` - The rejected value
+* `{field}` or property - The property or field that was validated
+* `{validationType}` - The name of the constraint validator
+* `{validationData}` - The value of the constraint definition, e.g size=5..10, then this value is 5..10
+* `{targetName}` - The name of the user, shared constraint or form
+
+### i18n Validator Replacements
+
+* `{DiscreteValidator}` - operation, operationValue
+* `{InListValidator}` - inList
+* `{MaxValidator}` - max
+* `{MinValidator}` - min
+* `{RangeValidator}` - range, min, max
+* `{RegexValidator}` - regex
+* `{SameAsValidator}`, `{SameAsNoCaseValidator}` - SameAs
+* `{SizeValidator}` - size, min, max
+* `{TypeValidator}` - type
+
+### Examples
+
+```javascript
+blank=The field {property} must contain a value.
+email=The field {property} is not a valid email address.
+unique=The field {property} is not a unique value.
+size=The field {property} was not in the size range of {size}.
+inlist=The field {property} was not in the list of possible values.
+validator=There was a problem with {property}.
+min=The minimum value {min} was not met for the field {property}.
+max=The maximum value {max} was exceeded for the field {property}.
+range=The range was not met for the field {property}.
+matches=The field {property} does not match {regex}.
+numeric=The field {property} is not a valid number.
+```
