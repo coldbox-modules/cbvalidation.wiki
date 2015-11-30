@@ -9,7 +9,7 @@ prc.validationResults = validateModel( obj );
 
 ## Views:
 
-```javascript
+```html
 <-- Display all errors as a message box --->
 #getInstance( "MessageBox@cbMessagebox" )
 	.renderMessage( type="error", messageArray=prc.validationResults.getAllErrors() )#
@@ -28,3 +28,5 @@ If you want more control you can use the `hasErrors()` and iterate over the erro
 ```
 
 You can even use the results object in your views to get specific field errors, messagesbox, etc. 
+
+## Common Methods
