@@ -12,8 +12,6 @@
 	* [Validating Custom Fields](https://github.com/ColdBox/cbox-validation/wiki/Validating-Custom-Fields)
 * [Displaying Errors](https://github.com/ColdBox/cbox-validation/wiki/Displaying-Errors)
 * [i18n Integration](https://github.com/ColdBox/cbox-validation/wiki/i18n-Integration)
-	* [Global {} replacements](https://github.com/ColdBox/cbox-validation/wiki/i18n-Global-Replacements)
-	* [Validator {} replacements](https://github.com/ColdBox/cbox-validation/wiki/i18n-Validator-Replacements)
 * [WireBox DSL & Integration](https://github.com/ColdBox/cbox-validation/wiki/Wirebox-DSL-&-Integration)
 * [Custom Validators](https://github.com/ColdBox/cbox-validation/wiki/Custom-Validators)
 * [Custom Validation Managers](https://github.com/ColdBox/cbox-validation/wiki/Custom-Validation-Managers)
