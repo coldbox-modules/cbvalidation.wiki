@@ -1,20 +1,21 @@
 After validation you can use the same results object and use it to display the validation errors in your client side:
 
-Handlers:
+## Handlers:
 
 ```javascript
 // store the validation results in the request collection
 prc.validationResults = validateModel( obj );
 ```
 
-Views:
+## Views:
 
 ```javascript
-<-- DDisplay all errors as a message box --->
-#getPlugin("MessageBox").renderMessage(type="error",messageArray=prc.validationResults.getAllErrors())#
+<-- Display all errors as a message box --->
+#getInstance( "MessageBox@cbMessagebox" )
+	.renderMessage( type="error", messageArray=prc.validationResults.getAllErrors() )#
 ```
 
-If you want more control you can use the hasErrors() and iterate over the errors to display:
+If you want more control you can use the `hasErrors()` and iterate over the errors to display:
 
 ```javascript
 <cfif prc.validationResults.hasErrors()>
@@ -26,4 +27,4 @@ If you want more control you can use the hasErrors() and iterate over the errors
 </cfif>
 ```
 
-You can even use the results object in your views to get specific field errors, messagesbox, etc.
+You can even use the results object in your views to get specific field errors, messagesbox, etc. 
