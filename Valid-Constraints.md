@@ -26,7 +26,7 @@ propertyName = {
 	// value in list
 	inList : list
 
-	// value is unique in the database via the ORM object ONLY
+	// value is unique in the database via the cborm module, it must be installed
 	unique : true
 	
 	// discrete math modifiers
