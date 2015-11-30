@@ -1,4 +1,3 @@
-* [Introduction](https://github.com/ColdBox/cbox-validation/wiki/Introduction)
 * [Configuration](https://github.com/ColdBox/cbox-validation/wiki/Configuration)
 * [Declaring Constraints](https://github.com/ColdBox/cbox-validation/wiki/Declaring-Constraints)
 	* [Configuration File](https://github.com/ColdBox/cbox-validation/wiki/Configuration-File)
