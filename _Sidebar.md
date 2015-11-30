@@ -6,8 +6,6 @@
 	* [Unique Constraints](https://github.com/ColdBox/cbox-validation/wiki/Unique-Constraints)
 	* [Constraint Custom Messages](https://github.com/ColdBox/cbox-validation/wiki/Constraint-Custom-Messages)
 	* [Custom Message Replacements](https://github.com/ColdBox/cbox-validation/wiki/Custom-Message-Replacements)
-		* [Global {} replacements](https://github.com/ColdBox/cbox-validation/wiki/Global-Replacements)
-		* [Validator {}  replacements](https://github.com/ColdBox/cbox-validation/wiki/Validator-Replacements)
 * [Validating Constraints](https://github.com/ColdBox/cbox-validation/wiki/Validating-Constraints)
 	* [Validating with shared constraints](https://github.com/ColdBox/cbox-validation/wiki/Validating-With-Shared-Constraints)
 	* [Validating with a-la-carte constraints](https://github.com/ColdBox/cbox-validation/wiki/Validating-With-a-la-carte-Constraints)
