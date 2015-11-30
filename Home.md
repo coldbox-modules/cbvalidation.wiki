@@ -1,25 +1,8 @@
-Welcome to the cbox-validation wiki!
+# Welcome to the ColdBox Validation Module
 
-* [Introduction](https://github.com/ColdBox/cbox-validation/wiki/Introduction)
-* [Configuration](https://github.com/ColdBox/cbox-validation/wiki/Configuration)
-* [Declaring Constraints](https://github.com/ColdBox/cbox-validation/wiki/Declaring-Constraints)
-	* [Configuration File](https://github.com/ColdBox/cbox-validation/wiki/Configuration-File)
-	* [Domain Object](https://github.com/ColdBox/cbox-validation/wiki/Domain-Object)
-* [Valid Constraints](https://github.com/ColdBox/cbox-validation/wiki/Valid-Constraints)
-	* [Unique Constraints](https://github.com/ColdBox/cbox-validation/wiki/Unique-Constraints)
-	* [Constraint Custom Messages](https://github.com/ColdBox/cbox-validation/wiki/Constraint-Custom-Messages)
-	* [Custom Message Replacements](https://github.com/ColdBox/cbox-validation/wiki/Custom-Message-Replacements)
-		* [Global {} replacements](https://github.com/ColdBox/cbox-validation/wiki/Global-Replacements)
-		* [Validator {}  replacements](https://github.com/ColdBox/cbox-validation/wiki/Validator-Replacements)
-* [Validating Constraints](https://github.com/ColdBox/cbox-validation/wiki/Validating-Constraints)
-	* [Validating with shared constraints](https://github.com/ColdBox/cbox-validation/wiki/Validating-With-Shared-Constraints)
-	* [Validating with a-la-carte constraints](https://github.com/ColdBox/cbox-validation/wiki/Validating-With-a-la-carte-Constraints.md)
-	* [Validating Custom Fields](https://github.com/ColdBox/cbox-validation/wiki/Validating-Customg-Fields)
-* [Displaying Errors](https://github.com/ColdBox/cbox-validation/wiki/Displaying-Errors)
-	* [Common Methods](https://github.com/ColdBox/cbox-validation/wiki/common-Methods)
-* [i18n Integration](https://github.com/ColdBox/cbox-validation/wiki/i18n-Integration)
-	* [Global {} replacements](https://github.com/ColdBox/cbox-validation/wiki/i18n-Global-Replacements.md)
-	* [Validator {} replacements](https://github.com/ColdBox/cbox-validation/wiki/i18n-Validator-Replacements.md)
-* [WireBox DSL & Integration](https://github.com/ColdBox/cbox-validation/wiki/Wirebox-DSL-&-Integration)
-* [Custom Validators](https://github.com/ColdBox/cbox-validation/wiki/Custom-Validators)
-* [Custom Validation Managers](https://github.com/ColdBox/cbox-validation/wiki/Custom-Validation-Managers)
+ColdBox sports its own server side validation engine so it can provide you with a unified approach to object and form validation. We have based it on several interfaces, so you can also use any validation framework in your as long as they implement the required interfaces (See the included API Docs). 
+
+> ColdBox Validation is not supported on CF 8. You'll need to have CF 9 and up or Lucee. 
+
+## Introduction
+ColdBox validation is based on a way to declaratively specify validation rules for properties or fields in an object or form. The constraints can exist inside of the target object or you can define object and form constraints in your ColdBox [configuration file](http://coldbox.ortusbooks.com/content/configuration/coldboxcfc/index.html) so you can reuse validation constraints or as we call them: **shared constraints**.
