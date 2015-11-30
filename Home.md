@@ -12,7 +12,7 @@ ColdBox validation is based on a way to declaratively specify validation rules f
 
 ## Instructions
 
-Just drop into your **modules** folder or use the box-cli to install
+Just drop into your **modules** folder or use [CommandBox](www.ortussolutions.com/products/commandbox) to install
 
 `box install cbvalidation`
 
