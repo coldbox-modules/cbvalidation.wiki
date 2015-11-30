@@ -1,20 +1,25 @@
-Most likely you will be validating your objects at the controller layer in your ColdBox event handlers. All event handlers, plugins and interceptors have some new methods thanks to our framework super type ([See API Docs](http://apidocs.coldbox.org/)).
+Most likely you will be validating your objects at the controller layer in your ColdBox event handlers. All event handlers,layouts, views and interceptors have some new methods thanks to our module mixins.
 
-```javascript
-getValidationManager()
-validateModel( target, [fields="*"], [constraints=""], [locale=""], [excludeFields=""] )
+```js
+/**
+* Validate an object or structure according to the constraints rules.
+* @target An object or structure to validate
+* @fields The fields to validate on the target. By default, it validates on all fields
+* @constraints A structure of constraint rules or the name of the shared constraint rules to use for validation
+* @locale The i18n locale to use for validation messages
+* @excludeFields The fields to exclude in the validation
+* 
+* @return cbvalidation.model.result.IValidationResult
+*/
+function validateModel()
+
+/**
+* Retrieve the application's configured Validation Manager
+*/
+function getValidationManager()
 ```
 
-| Constraint | Type | Default | Description |
-| --- | --- | --- | --- |
-| target | anhy | --- | The object to validate or a structure of name-value pairs to validate, this can be the request collection or the private collection or any structure you would like to validate. |
-| fields | string | * | By default it will validate all the fields in the constraints structure or you can validate only certain fields. |
-| excludeFields | string | --- | The fields to exclude in the validation |
-| constraints | stringn or structure | empty | Optional constraints to validate the form or object with. By default it look in the object for the constraints. You can pass a shared name (from your configuration file) or a structure of constraints. |
-| locale | string | empty | The optional i18n locale to validate with. You can retrieve the current user's locale via getFWLocale(). All the validation messages will be taken from your resource bundles, if defined! |
-
-
-You pass in your target object or structure, an optional list of fields or properties to validate only (by default it does all of them), an an optional constraints argument which can be the shared name or an actual constraints structure a-la-carte. If no constraints are passed, then we will look for the constraints in the target object as a public property called 'constraints'. The validateModel() method returns coldbox.system.validation.result.IValidationResult type object, which you can then use for validation.
+You pass in your target object or structure, an optional list of fields or properties to validate only (by default it does all of them), an an optional constraints argument which can be the shared name or an actual constraints structure a-la-carte. If no constraints are passed, then we will look for the constraints in the target object as a public property called `constraints`. The `validateModel()` method returns a `cbvalidation.models.results.IValidationResult` type object, which you can then use for evaluating the validation.
 
 ```javascript
 function saveUser(event,rc,prc){
@@ -24,7 +29,7 @@ function saveUser(event,rc,prc){
 	prc.validationResults = validateModel( user );
 
 	if( prc.validationResults.hasErrors() ){
-		getPlugin("MessageBox").error( messageArray=prc.validationResults.getAllErrors() );
+		// show errors
 	}
 	else{
 		// save
@@ -37,7 +42,6 @@ The return of validate model is our results interface which has cool methods lik
 
 
 ```javascript
-import coldbox.system.validation.result.*;
 interface{
 
 	/**
@@ -115,7 +119,7 @@ interface{
 }
 ```
 
-Some of these methods return error objects which adhere to our Error Interface: coldbox.system.validation.result.IValidationError, which can quickly tell you what field had the exception, what was the rejected value and the validation message:
+Some of these methods return error objects which adhere to our Error Interface: `cbvalidation.models.result.IValidationError`, which can quickly tell you what field had the exception, what was the rejected value and the validation message:
 
 ```javascript
 /**
@@ -188,4 +192,3 @@ any function getRejectedValue();
 * [Validating with shared constraints](https://github.com/ColdBox/cbox-validation/wiki/Validating-With-Shared-Constraints)
 * [Validating with a-la-carte constraints](https://github.com/ColdBox/cbox-validation/wiki/Validating-With-a-la-carte-Constraints.md)
 * [Validating Custom Fields](https://github.com/ColdBox/cbox-validation/wiki/Validating-Customg-Fields)
-
