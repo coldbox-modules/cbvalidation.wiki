@@ -1,4 +1,4 @@
-You can build also your own validators by implementing our interface coldbox.system.validation.validators.IValidator:
+You can build also your own validators by implementing our interface `cbvalidaton.models.validators.IValidator` :
 
 ```javascript
 /**
@@ -8,7 +8,7 @@ You can build also your own validators by implementing our interface coldbox.sys
 * @field.hint The field on the target object to validate on
 * @targetValue.hint The target value to validate
 */
-boolean function validate(required coldbox.system.validation.result.IValidationResult validationResult, required any target, required string field, any targetValue, string validationData);
+boolean function validate(required cbvalidation.models.result.IValidationResult validationResult, required any target, required string field, any targetValue, string validationData);
 
 /**
 * Get the name of the validator
@@ -17,9 +17,9 @@ string function getName();
 ```
 
 The arguments received are:
-* validationResults : The validation result object
-* field : The field or property in the object that is in validation
-* targetValue : The value to test
+* `validationResults` : The validation result object
+* `field` : The field or property in the object that is in validation
+* `targetValue` : The value to test
 
 Here is a sample validator:
 
@@ -31,7 +31,7 @@ www.coldbox.org | www.luismajano.com | www.ortussolutions.com
 ********************************************************************************
 The ColdBox validator interface, all inspired by awesome Hyrule Validation Framework by Dan Vega
 */
-component accessors="true" implements="coldbox.system.validation.validators.IValidator" singleton{
+component accessors="true" implements="cbvalidation.models.validators.IValidator" singleton{
 
 	property name="name";
 	
@@ -48,7 +48,7 @@ component accessors="true" implements="coldbox.system.validation.validators.IVal
 	* @targetValue.hint The target value to validate
 	* @validationData.hint The validation data the validator was created with
 	*/
-	boolean function validate(required coldbox.system.validation.result.IValidationResult validationResult, required any target, required string field, any targetValue, string validationData){
+	boolean function validate(required cbvalidation.models.result.IValidationResult validationResult, required any target, required string field, any targetValue, string validationData){
 		
 		// Simple Tests
 		if( !isNull(arguments.targetValue) AND arguments.targetValue <= arguments.validationData ){
