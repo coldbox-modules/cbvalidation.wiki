@@ -66,7 +66,6 @@ Here is a little reference table for you:
 | method | method name | --- | The name of a method to call in the target object for validation. The function must return boolean and accepts two parameters: value and target. |
 | min | numeric | --- | The value must be greater than or equal to this minimum value |
 | max | numeric | --- | The value must be less than or equal to this maximum value |
-| unique | boolean | --- | The value must be unique in the ORM object table. Please make sure the name of the property is enclosed in double quotes as the property case has to be the same. e.g. "username" |
 | validator | instantiation path or wirebox DSL  | --- | You can also build your own validators instead of our internal ones. This value will be the instantiation path to the validator or a wirebox id string. Example: validator="mymodel.validators.MyValidator", validator="id:MyValidator" |
 
 #### Child Chapters
