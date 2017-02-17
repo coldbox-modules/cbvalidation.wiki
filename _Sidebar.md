@@ -14,4 +14,5 @@
 * [i18n Integration](https://github.com/ColdBox/cbox-validation/wiki/i18n-Integration)
 * [WireBox DSL & Integration](https://github.com/ColdBox/cbox-validation/wiki/Wirebox-DSL-&-Integration)
 * [Custom Validators](https://github.com/ColdBox/cbox-validation/wiki/Custom-Validators)
-* [Custom Validation Managers](https://github.com/ColdBox/cbox-validation/wiki/Custom-Validation-Managers)
+        * [Advanced Custom Validators](https://github.com/coldbox-modules/cbox-validation/wiki/Advanced-Custom-Validators)
+        * [Custom Validation Managers](https://github.com/ColdBox/cbox-validation/wiki/Custom-Validation-Managers)
