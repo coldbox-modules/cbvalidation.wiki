@@ -32,8 +32,8 @@ component persistent="true"{
 	this.constraints = {
 		fname = { required = true },
 		lname = { required = true},
-		username = {required=true, size=6..10},
-		password = {required=true, size=6..8},
+		username = {required=true, size="6..10"},
+		password = {required=true, size="6..8"},
 		email = {required=true, type="email"},
 		age = {required=true, type="numeric", min=18}
 	};
