@@ -1,7 +1,7 @@
 You can use multiple custom validators or pass in arbitrary data to custom validators by specifying the validator name as the key in the rules struct.
 
 ```javascript
-this.validators = {
+this.constraints = {
     existsInDBValidator = {
         table = "table_name",
         column = "column_name"
