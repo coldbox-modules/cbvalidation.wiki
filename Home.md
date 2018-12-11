@@ -1,6 +1,6 @@
 # Welcome to the ColdBox Validation Module
 
-ColdBox sports its own server side validation engine so it can provide you with a unified approach to object and form validation. We have based it on several interfaces, so you can also use any validation framework in your as long as they implement the required interfaces (See the included API Docs). 
+ColdBox sports its own server side validation engine so it can provide you with a unified approach to object and form validation. We have based it on several interfaces, so you can also use any validation framework in your application as long as they implement the required interfaces (See the included API Docs). 
 
 ## System Requirements
 - Lucee 4.5+
