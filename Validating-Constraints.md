@@ -190,5 +190,5 @@ any function getRejectedValue();
 
 #### Child Chapters
 * [Validating with shared constraints](https://github.com/ColdBox/cbox-validation/wiki/Validating-With-Shared-Constraints)
-* [Validating with a-la-carte constraints](https://github.com/ColdBox/cbox-validation/wiki/Validating-With-a-la-carte-Constraints.md)
+* [Validating with a-la-carte constraints](https://github.com/ColdBox/cbox-validation/wiki/Validating-With-a-la-carte-Constraints)
 * [Validating Custom Fields](https://github.com/ColdBox/cbox-validation/wiki/Validating-Customg-Fields)
